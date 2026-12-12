@@ -1,11 +1,10 @@
-<img width="520" height="520" alt="profile" src="https://github.com/user-attachments/assets/58f3c2ff-d9a9-4f87-81c7-9783c199e845" />
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:6B4F1E,100:D6B56D&height=240&section=header&text=Shalini%20M&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Founder%20%26%20CEO%20%E2%80%93%20Citizen%20AI&descAlignY=60&descSize=22&descColor=FFFFFF" width="100%" alt="Shalini M – Founder & CEO, Citizen AI" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=800&color=EBD7A6&center=true&vCenter=true&width=760&height=50&lines=Founder+%26+CEO+%E2%80%93+Citizen+AI;Full+Stack+Developer;AI+Solutions+%26+Automation;Technology+Entrepreneur" alt="Founder & CEO – Citizen AI | Full Stack Developer | AI Solutions & Automation" />
 
-<img src="profile.png" width="190" alt="Shalini M" />
+<img src="https://github.com/user-attachments/assets/58f3c2ff-d9a9-4f87-81c7-9783c199e845" width="190" alt="Shalini M" />
 
 <br/>
 
