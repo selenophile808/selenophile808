@@ -1,3 +1,4 @@
+<img width="520" height="520" alt="profile" src="https://github.com/user-attachments/assets/58f3c2ff-d9a9-4f87-81c7-9783c199e845" />
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:6B4F1E,100:D6B56D&height=240&section=header&text=Shalini%20M&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Founder%20%26%20CEO%20%E2%80%93%20Citizen%20AI&descAlignY=60&descSize=22&descColor=FFFFFF" width="100%" alt="Shalini M – Founder & CEO, Citizen AI" />
