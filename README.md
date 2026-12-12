@@ -11,7 +11,7 @@
 
 </div>
 
-<img src="h-about.svg" width="100%" alt="About" />
+<img src="https://github.com/user-attachments/assets/01ad1efc-5b19-404d-a230-f9ac8f4226a4" width="100%" alt="About" />
 
 I am **Shalini M**, Founder & CEO of **[Citizen AI](https://citizenai.in)**, a creative and technology studio that helps small businesses, students and women entrepreneurs build their digital presence through web development, AI solutions and branding.
 
@@ -19,7 +19,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 
 > *We Create, You Grow.*
 
-<img src="h-story.svg" width="100%" alt="Founder Story" />
+<img src="https://github.com/user-attachments/assets/56eeb54f-e997-48d8-8c33-527d3dcd1314" width="100%" alt="Founder Story" />
 
 **Where it began.** At the Startup Singam Bootcamp (Homepreneur Student Edition 2026, Loyola College, Chennai), we submitted a pitch for a Homepreneur Assistant idea, and it was selected for the bootcamp. There we saw how many people start businesses and grow through them, and we asked ourselves: why shouldn't we start our own startup? We also met many accomplished young women and girls there.
 
@@ -29,7 +29,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 
 **Vision.** To evolve like AI, so that our services are part of every citizen's growth.
 
-<img src="h-services.svg" width="100%" alt="Citizen AI" />
+<img src="https://github.com/user-attachments/assets/6574ec54-2db1-4347-847a-c9436f93c044" width="100%" alt="Citizen AI" />
 
 | What we do | Details |
 |---|---|
@@ -39,14 +39,14 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 | **Social Media & AI Content** | Content creation and social media management |
 | **Ongoing Support** | API integration, domain and hosting setup, SEO and website maintenance |
 
-<img src="h-leadership.svg" width="100%" alt="Leadership & Business" />
+<img src="https://github.com/user-attachments/assets/9ffd7559-29f2-4b9c-b1c3-8b2c0329dee1" width="100%" alt="Leadership & Business" />
 
 - **Team coordination** and **project planning** across client projects
 - **Client communication** from requirements to delivery
 - **Business strategy** for Citizen AI's services and growth
 - **Project delivery**, from planning and development to deployment
 
-<img src="h-experience.svg" width="100%" alt="Experience" />
+<img src="https://github.com/user-attachments/assets/bb3fb949-14df-496f-860b-84961158dc8f" width="100%" alt="Experience" />
 
 **Founder & CEO – [Citizen AI](https://citizenai.in)** (Creative & Technology Studio) &nbsp;·&nbsp; *2026 – Present*
 - Founded and lead Citizen AI, delivering web, AI and digital branding solutions to small businesses.
@@ -55,7 +55,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 - Designed, developed and deployed [learntosuccess365.in](https://learntosuccess365.in), a CAD/CAE online training platform, handling frontend, backend integration, database, admin dashboard, QR certificate verification and deployment.
 - Provide website and app development, UI/UX design, branding, AI content and social media management for student and women entrepreneurs.
 
-<img src="h-work.svg" width="100%" alt="Selected Work" />
+<img src="https://github.com/user-attachments/assets/30ae6755-d2ae-4be1-9318-0c61d9ebca32" width="100%" alt="Selected Work" />
 
 | Project | Stack | Highlights |
 |---|---|---|
@@ -65,7 +65,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 | **[AI Resume Analyzer](https://github.com/selenophile808/resume-analyzer)** | Python, Flask, Streamlit, Claude API | PDF resume upload and analysis with Claude API-based ATS evaluation and improvement suggestions. |
 | **[AI Student Support Assistant](https://github.com/selenophile808/ai-student-support-assistant)**<br>IBM TNSDC Project | Python, Flask, scikit-learn, Gemini API | RAG-based student support chatbot using TF-IDF document retrieval and Gemini API responses. |
 
-<img src="h-skills.svg" width="100%" alt="Technical Skills" />
+<img src="https://github.com/user-attachments/assets/838c4c47-f325-4237-a167-9614755d6769" width="100%" alt="Technical Skills" />
 
 **Languages**
 <p>
@@ -113,14 +113,14 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 
 **Core Concepts:** Object-Oriented Programming, Data Structures and Algorithms (Basics), REST APIs
 
-<img src="h-github.svg" width="100%" alt="GitHub" />
+<img src="https://github.com/user-attachments/assets/4ff6f7ea-7c92-42f7-a465-269ae46e6848" width="100%" alt="GitHub" />
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=selenophile808&show_icons=true&count_private=true&bg_color=0D0D0D&title_color=EBD7A6&icon_color=D6B56D&text_color=FFFFFF&border_color=D6B56D&hide_rank=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selenophile808&layout=compact&bg_color=0D0D0D&title_color=EBD7A6&text_color=FFFFFF&border_color=D6B56D" />
 </p>
 
-<img src="h-highlights.svg" width="100%" alt="Highlights" />
+<img src="https://github.com/user-attachments/assets/81992014-0599-4d65-a69f-e09bf8a7aee3" width="100%" alt="Highlights" />
 
 | | Achievement | Details |
 |---|---|---|
@@ -202,11 +202,9 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 
 </details>
 
-<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
-
 <div align="center">
 
-<img src="h-connect.svg" width="100%" alt="Let's Work Together" />
+<img src="https://github.com/user-attachments/assets/fba8d72d-eac7-4dcd-ad04-8dfc5b1083b4" width="100%" alt="Let's Work Together" />
 
 **Founder & CEO – Citizen AI** · *We Create, You Grow.*
 
@@ -217,13 +215,4 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 
 <img src="https://github.com/user-attachments/assets/977401b0-7fd3-4bda-861e-29ad5db4b9e2" width="100%" alt="We Create, You Grow." />
 
-</div><img width="1200" height="260" alt="h-work" src="https://github.com/user-attachments/assets/30ae6755-d2ae-4be1-9318-0c61d9ebca32" />
-<img width="1200" height="260" alt="h-story" src="https://github.com/user-attachments/assets/56eeb54f-e997-48d8-8c33-527d3dcd1314" />
-<img width="1200" height="260" alt="h-skills" src="https://github.com/user-attachments/assets/838c4c47-f325-4237-a167-9614755d6769" />
-<img width="1200" height="260" alt="h-services" src="https://github.com/user-attachments/assets/6574ec54-2db1-4347-847a-c9436f93c044" />
-<img width="1200" height="260" alt="h-leadership" src="https://github.com/user-attachments/assets/9ffd7559-29f2-4b9c-b1c3-8b2c0329dee1" />
-<img width="1200" height="260" alt="h-highlights" src="https://github.com/user-attachments/assets/81992014-0599-4d65-a69f-e09bf8a7aee3" />
-<img width="1200" height="260" alt="h-github" src="https://github.com/user-attachments/assets/4ff6f7ea-7c92-42f7-a465-269ae46e6848" />
-<img width="1200" height="260" alt="h-experience" src="https://github.com/user-attachments/assets/bb3fb949-14df-496f-860b-84961158dc8f" />
-<img width="1200" height="260" alt="h-connect" src="https://github.com/user-attachments/assets/fba8d72d-eac7-4dcd-ad04-8dfc5b1083b4" />
-<img width="1200" height="260" alt="h-about" src="https://github.com/user-attachments/assets/01ad1efc-5b19-404d-a230-f9ac8f4226a4" />
+</div>
