@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:6B4F1E,100:D6B56D&height=240&section=header&text=Shalini%20M&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Founder%20%26%20CEO%20%E2%80%93%20Citizen%20AI&descAlignY=60&descSize=22&descColor=FFFFFF" width="100%" alt="Shalini M – Founder & CEO, Citizen AI" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=800&color=EBD7A6&center=true&vCenter=true&width=760&height=50&lines=Founder+%26+CEO+%E2%80%93+Citizen+AI;Full+Stack+Developer;AI+Solutions+%26+Automation;Technology+Entrepreneur" alt="Founder & CEO – Citizen AI | Full Stack Developer | AI Solutions & Automation" />
-
-<img src="https://github.com/user-attachments/assets/58f3c2ff-d9a9-4f87-81c7-9783c199e845" width="190" alt="Shalini M" />
-
-<br/>
+<img src="https://github.com/user-attachments/assets/05dc8d81-bbe3-4856-a592-62261303927b" width="100%" alt="Shalini M – Founder & CEO, Citizen AI | Full Stack Developer | AI Solutions & Automation" />
 
 <a href="https://citizenai.in"><img src="https://img.shields.io/badge/Citizen_AI-citizenai.in-8A6A2E?style=for-the-badge&logo=googlechrome&logoColor=EBD7A6" /></a>
 <a href="https://shalini-m-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=EBD7A6" /></a>
@@ -17,7 +11,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 ## About
 
@@ -27,7 +21,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 
 > *We Create, You Grow.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 ## Citizen AI
 
@@ -39,7 +33,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 | **Social Media & AI Content** | Content creation and social media management |
 | **Ongoing Support** | API integration, domain and hosting setup, SEO and website maintenance |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 ## Leadership & Business
 
@@ -48,7 +42,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 - **Business strategy** for Citizen AI's services and growth
 - **Project delivery**, from planning and development to deployment
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 ## Experience
 
@@ -57,7 +51,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 - Designed, developed and deployed [learntosuccess365.in](https://learntosuccess365.in), a CAD/CAE online training platform, handling frontend, backend integration, database, admin dashboard, QR certificate verification and deployment.
 - Provide website and app development, UI/UX design, branding, AI content and social media management for student and women entrepreneurs.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 ## Selected Work
 
@@ -68,7 +62,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 | **[AI-Powered Resume Analyzer](https://github.com/selenophile808/resume-analyzer)** | Python, Flask, Streamlit, Claude API | Analyzes resumes, gives an ATS score and personalized improvement suggestions. |
 | **[Smart Health Monitoring & Appointment System](https://github.com/selenophile808/smart-health-monitoring-and-appointment-system)** | Django, Python | Patient, doctor and admin modules with appointment booking. |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 ## Technical Skills
 
@@ -110,7 +104,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
   <img src="https://img.shields.io/badge/Figma-0D0D0D?style=for-the-badge&logo=figma&logoColor=EBD7A6" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 ## GitHub
 
@@ -119,7 +113,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selenophile808&layout=compact&bg_color=0D0D0D&title_color=EBD7A6&text_color=FFFFFF&border_color=D6B56D" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 ## Highlights
 
@@ -201,7 +195,7 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:D6B56D,100:000000&height=2&section=header" width="100%" />
+<img src="https://github.com/user-attachments/assets/5f697f1c-9571-4548-93d0-df01bb477819" width="100%" alt="" />
 
 <div align="center">
 
@@ -214,6 +208,6 @@ Alongside leading Citizen AI, I work as a **full stack developer**, building and
 <a href="https://www.instagram.com/citizen.ai_/"><img src="https://img.shields.io/badge/Instagram-8A6A2E?style=for-the-badge&logo=instagram&logoColor=EBD7A6" /></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ai.citizen0888@gmail.com"><img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=EBD7A6" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:6B4F1E,100:D6B56D&height=140&section=footer&text=We%20Create%2C%20You%20Grow.&fontSize=26&fontColor=FFFFFF&animation=fadeIn&fontAlignY=70" width="100%" alt="We Create, You Grow." />
+<img src="https://github.com/user-attachments/assets/977401b0-7fd3-4bda-861e-29ad5db4b9e2" width="100%" alt="We Create, You Grow." />
 
 </div>
