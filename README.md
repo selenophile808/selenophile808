@@ -1,13 +1,15 @@
 <h1 align="center">Hi, I'm Shalini M 👋</h1>
+<h3 align="center">Founder &amp; CEO – Citizen AI | Full Stack Developer</h3>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&height=45&lines=Python+%26+Django+Developer;Building+AI-powered+web+apps;Founder+of+Citizen+AI;Open+to+internships+%26+IT+roles" alt="Python & Django Developer | Building AI-powered web apps | Founder of Citizen AI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&height=45&lines=Founder+%26+CEO+%E2%80%93+Citizen+AI;Full+Stack+Developer;AI+Solutions+%26+Automation;We+Create%2C+You+Grow." alt="Founder & CEO – Citizen AI | Full Stack Developer | AI Solutions & Automation" />
 </p>
 
 <!-- Quick links -->
 <p align="center">
   <a href="https://shalini-m-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-shalini--m--portfolio.netlify.app-2a5298?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/shalini-m-b765b8291"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shalinimoorthi87@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ai.citizen0888@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://citizenai.in"><img src="https://img.shields.io/badge/Citizen_AI-citizenai.in-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://learntosuccess365.in"><img src="https://img.shields.io/badge/Live_Project-learntosuccess365.in-222222?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=selenophile808&style=for-the-badge&color=2a5298&label=Profile+Views" />
 </p>
@@ -16,13 +18,13 @@
 
 ## 🙋‍♀️ About Me
 
+- 🚀 **Founder & CEO of Citizen AI**, a creative & technology studio. *We Create, You Grow.*
 - 🎓 Final-year B.E. Computer Science student at **Chettinad College of Engineering and Technology**
 - 📍 Karur, Tamil Nadu, India
 - 🛠️ I build web applications with **Python, Django and Flask**, and integrate **Generative AI (Claude, Gemini, RAG)** into real products
-- 🚀 Founder of **Citizen AI**, an AI and technology startup
 - 🌐 Built and deployed a live client platform: [learntosuccess365.in](https://learntosuccess365.in)
 - 🎯 Goal: become an **AI & Machine Learning Engineer**
-- 💼 Open to **internships and entry-level IT roles** in software development and AI
+- 💼 Open to **Software Developer opportunities**
 
 ---
 
@@ -58,7 +60,7 @@
 <p>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
@@ -74,9 +76,9 @@
 
 ## 💼 Experience
 
-**Founder – [Citizen AI](https://citizenai-official.github.io)** (AI & Technology Startup) &nbsp;·&nbsp; *2026 – Present*
-- Founded and lead an AI and technology startup delivering web, AI, and digital branding solutions to small businesses.
-- Designed, developed, and deployed [learntosuccess365.in](https://learntosuccess365.in), a CAD/CAE online training platform, handling frontend, backend, database, admin panel, and deployment for a paying client.
+**Founder & CEO – [Citizen AI](https://citizenai.in)** (Creative & Technology Studio) &nbsp;·&nbsp; *2026 – Present*
+- Founded and lead Citizen AI, a creative and technology studio delivering web, AI, and digital branding solutions to small businesses.
+- Designed, developed, and deployed [learntosuccess365.in](https://learntosuccess365.in), a CAD/CAE online training platform, handling frontend, backend, database, admin panel, and deployment for a client.
 - Deliver website and app development, UI/UX design, branding, AI content, and social media management for student and women entrepreneurs.
 - Provide end-to-end support including API integration, domain and hosting setup, SEO, and website maintenance.
 
@@ -86,7 +88,7 @@
 
 | Project | Stack | Highlights |
 |---|---|---|
-| **[Learn to Success 365](https://learntosuccess365.in)**<br>CAD/CAE Training Platform | Django, Python, HTML, CSS | Student portal, admin portal and certificate verification. Live on Railway. |
+| **[Learn to Success 365](https://learntosuccess365.in)**<br>CAD/CAE Training Platform | Node.js, Express, MySQL | Student portal, admin dashboard and QR certificate verification. Live client platform. |
 | **[AI Student Support Assistant](https://github.com/selenophile808/ai-student-support-assistant)**<br>IBM TNSDC Agentic AI Internship | Python, Flask, scikit-learn, Gemini API | Agentic AI assistant for college queries using **RAG**, **tool calling** and **conversation memory**, with an offline fallback mode. |
 | **[AI-Powered Resume Analyzer](https://github.com/selenophile808/resume-analyzer)** | Python, Flask, Streamlit, Claude API | Analyzes resumes, gives an ATS score and personalized improvement suggestions. |
 | **[Smart Health Monitoring & Appointment System](https://github.com/selenophile808/smart-health-monitoring-and-appointment-system)** | Django, Python | Patient, doctor and admin modules with appointment booking. |
@@ -114,7 +116,7 @@
 
 | | Achievement | Details |
 |---|---|---|
-| 🚀 | Founded Citizen AI | Founded an AI and technology startup delivering web development and AI solutions to clients |
+| 🚀 | Founder & CEO, Citizen AI | Founded and lead a creative and technology studio delivering web development and AI solutions to clients |
 | 💼 | First Client Project Delivered | Built and deployed [learntosuccess365.in](https://learntosuccess365.in), a live CAD/CAE training platform |
 | 🤖 | IBM TNSDC Agentic AI Internship | Built an AI Student Support Assistant with RAG, tool calling and memory |
 | 🏁 | Smart India Hackathon 2026 | Participated with Team Citizen.ai, proposing AgriSustain AI for Panchayat-level weather and irrigation advisory |
@@ -192,10 +194,10 @@
 
 ## 🌐 Citizen AI
 
-*We Create. You Grow.* Website & App Development • UI/UX Design • Branding • Social Media • AI Content
+*We Create, You Grow.* Website & App Development • UI/UX Design • Branding • Social Media • AI Content
 
 <p>
-  <a href="https://citizenai-official.github.io"><img src="https://img.shields.io/badge/Website-citizenai--official.github.io-222222?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://citizenai.in"><img src="https://img.shields.io/badge/Website-citizenai.in-222222?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.instagram.com/citizen.ai_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://www.linkedin.com/company/citizenofficial/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ai.citizen0888@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -208,6 +210,7 @@
 <p align="center">
   <a href="https://shalini-m-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-shalini--m--portfolio.netlify.app-2a5298?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/shalini-m-b765b8291"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shalinimoorthi87@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ai.citizen0888@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://citizenai.in"><img src="https://img.shields.io/badge/Citizen_AI-citizenai.in-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://github.com/selenophile808"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
