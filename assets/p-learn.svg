@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="596" viewBox="0 0 1200 596" role="img" aria-label="Learning path"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B8934A"/><stop offset="0.5" stop-color="#F3E3B3"/><stop offset="1" stop-color="#B8934A"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset="0.5" stop-color="#D6B56D"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="-600" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset="0.5" stop-color="#F3E3B3"/><stop offset="1" stop-color="#000"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="5s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#D6B56D" stop-opacity="0.16"/><stop offset="1" stop-color="#D6B56D" stop-opacity="0"/></radialGradient>
+</defs><rect width="1200" height="596" fill="#000"/><rect x="0" y="0" width="1200" height="3" fill="url(#ln)"/><rect x="0" y="0" width="1200" height="3" fill="url(#flow)"/>
+<ellipse cx="1040" cy="60" rx="320" ry="90" fill="url(#gl)"><animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/></ellipse>
+<text x="60" y="52" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#B8934A"  letter-spacing="8" text-anchor="start" >13</text>
+<text x="60" y="104" font-family="Georgia,'Times New Roman',serif" font-size="46" fill="url(#gold)" font-weight="700" letter-spacing="3" text-anchor="start" >LEARNING PATH</text>
+<rect x="60" y="120" width="90" height="3" fill="#D6B56D"><animate attributeName="width" values="50;220;50" dur="5s" repeatCount="indefinite"/></rect>
+<text x="60" y="158" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="18" fill="#bfae86"  letter-spacing="1" text-anchor="start" >Where I am heading</text>
+<rect x="60" y="184" width="1080" height="84" fill="#0D0D0D" stroke="#3a2f14"/><rect x="60" y="184" width="5" height="84" fill="#D6B56D"/>
+<text x="86" y="218" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="21" fill="#EBD7A6" font-weight="700"  text-anchor="start" >AI / ML engineering</text>
+<text x="86" y="246" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#E8DDC2"   text-anchor="start" >Python fundamentals, scikit-learn and applied machine learning</text>
+<text x="1120" y="218" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="15" fill="#bfae86"   text-anchor="end" >NPTEL Joy of Computing · HackerRank Python</text>
+<rect x="60" y="278" width="1080" height="84" fill="#0D0D0D" stroke="#3a2f14"/><rect x="60" y="278" width="5" height="84" fill="#D6B56D"/>
+<text x="86" y="312" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="21" fill="#EBD7A6" font-weight="700"  text-anchor="start" >AI agents &amp; RAG</text>
+<text x="86" y="340" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#E8DDC2"   text-anchor="start" >Retrieval-augmented generation, agents, memory and vector search</text>
+<text x="1120" y="312" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="15" fill="#bfae86"   text-anchor="end" >IBM Agentic AI project · MongoDB AI skill badges</text>
+<rect x="60" y="372" width="1080" height="84" fill="#0D0D0D" stroke="#3a2f14"/><rect x="60" y="372" width="5" height="84" fill="#D6B56D"/>
+<text x="86" y="406" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="21" fill="#EBD7A6" font-weight="700"  text-anchor="start" >Claude API &amp; Claude Code</text>
+<text x="86" y="434" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#E8DDC2"   text-anchor="start" >Building with the Claude API and AI-assisted development</text>
+<text x="1120" y="406" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="15" fill="#bfae86"   text-anchor="end" >Anthropic: Claude Platform 101 · Claude Code 101</text>
+<rect x="60" y="466" width="1080" height="84" fill="#0D0D0D" stroke="#3a2f14"/><rect x="60" y="466" width="5" height="84" fill="#D6B56D"/>
+<text x="86" y="500" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="21" fill="#EBD7A6" font-weight="700"  text-anchor="start" >Full stack depth</text>
+<text x="86" y="528" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#E8DDC2"   text-anchor="start" >Node.js, Django, databases and deployment on real client projects</text>
+<text x="1120" y="500" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="15" fill="#bfae86"   text-anchor="end" >Citizen AI · Learn to Success 365</text>
+<rect x="0" y="593" width="1200" height="3" fill="url(#ln)"/><rect x="0" y="593" width="1200" height="3" fill="url(#flow)"/></svg>

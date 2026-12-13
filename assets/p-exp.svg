@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="699" viewBox="0 0 1200 699" role="img" aria-label="Internship and experience"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B8934A"/><stop offset="0.5" stop-color="#F3E3B3"/><stop offset="1" stop-color="#B8934A"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset="0.5" stop-color="#D6B56D"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="-600" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset="0.5" stop-color="#F3E3B3"/><stop offset="1" stop-color="#000"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="5s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#D6B56D" stop-opacity="0.16"/><stop offset="1" stop-color="#D6B56D" stop-opacity="0"/></radialGradient>
+</defs><rect width="1200" height="699" fill="#000"/><rect x="0" y="0" width="1200" height="3" fill="url(#ln)"/><rect x="0" y="0" width="1200" height="3" fill="url(#flow)"/>
+<ellipse cx="1040" cy="60" rx="320" ry="90" fill="url(#gl)"><animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/></ellipse>
+<text x="60" y="52" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#B8934A"  letter-spacing="8" text-anchor="start" >12</text>
+<text x="60" y="104" font-family="Georgia,'Times New Roman',serif" font-size="46" fill="url(#gold)" font-weight="700" letter-spacing="3" text-anchor="start" >INTERNSHIP &amp; EXPERIENCE</text>
+<rect x="60" y="120" width="90" height="3" fill="#D6B56D"><animate attributeName="width" values="50;220;50" dur="5s" repeatCount="indefinite"/></rect>
+<text x="60" y="158" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="18" fill="#bfae86"  letter-spacing="1" text-anchor="start" >Where I have worked and built</text>
+<rect x="60" y="184" width="1080" height="2" fill="#3a2f14"/>
+<text x="60" y="232" font-family="Georgia,'Times New Roman',serif" font-size="26" fill="#EBD7A6" font-weight="700"  text-anchor="start" >Founder &amp; CEO · Citizen AI</text>
+<text x="1140" y="232" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#bfae86"   text-anchor="end" >2026 – Present</text>
+<text x="60" y="266" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#B8934A"  letter-spacing="1" text-anchor="start" >Creative and technology studio · Karur, Tamil Nadu</text>
+<path d="M66 280.44 l6 6 -6 6 -6 -6z" fill="#D6B56D"/>
+<text x="90" y="294" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="18" fill="#E8DDC2"   text-anchor="start" >Lead web development, AI solutions and branding projects for small businesses, students and women entrepreneurs.</text>
+<path d="M66 314.44 l6 6 -6 6 -6 -6z" fill="#D6B56D"/>
+<text x="90" y="328" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="18" fill="#E8DDC2"   text-anchor="start" >Team coordination, project planning, client communication, business strategy and project delivery.</text>
+<rect x="60" y="348" width="1080" height="2" fill="#3a2f14"/>
+<text x="60" y="396" font-family="Georgia,'Times New Roman',serif" font-size="26" fill="#EBD7A6" font-weight="700"  text-anchor="start" >IBM TNSDC Agentic AI Internship</text>
+<text x="1140" y="396" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#bfae86"   text-anchor="end" >IBM TNSDC</text>
+<text x="60" y="430" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#B8934A"  letter-spacing="1" text-anchor="start" >Project: AI Student Support Assistant</text>
+<path d="M66 444.44 l6 6 -6 6 -6 -6z" fill="#D6B56D"/>
+<text x="90" y="458" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="18" fill="#E8DDC2"   text-anchor="start" >Built a RAG-based student support chatbot using TF-IDF document retrieval and Gemini API responses.</text>
+<path d="M66 478.44 l6 6 -6 6 -6 -6z" fill="#D6B56D"/>
+<text x="90" y="492" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="18" fill="#E8DDC2"   text-anchor="start" >Worked with tool calling and memory as part of the AI agent internship project.</text>
+<rect x="60" y="512" width="1080" height="2" fill="#3a2f14"/>
+<text x="60" y="560" font-family="Georgia,'Times New Roman',serif" font-size="26" fill="#EBD7A6" font-weight="700"  text-anchor="start" >Freelance Full Stack Developer</text>
+<text x="1140" y="560" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#bfae86"   text-anchor="end" >Jul 2026 – Present</text>
+<text x="60" y="594" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="17" fill="#B8934A"  letter-spacing="1" text-anchor="start" >Client project: Learn to Success 365</text>
+<path d="M66 607.44 l6 6 -6 6 -6 -6z" fill="#D6B56D"/>
+<text x="90" y="621" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="18" fill="#E8DDC2"   text-anchor="start" >Designed, developed and deployed learntosuccess365.in, a CAD/CAE online training platform, covering frontend, backend</text>
+<text x="90" y="649" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="18" fill="#E8DDC2"   text-anchor="start" >integration, database, admin dashboard, QR certificate verification and deployment.</text>
+<rect x="0" y="696" width="1200" height="3" fill="url(#ln)"/><rect x="0" y="696" width="1200" height="3" fill="url(#flow)"/></svg>
